@@ -150,6 +150,7 @@ test('orders each section from oldest to newest project', async ({ page }) => {
     'semver-questions',
     'sadpods',
     'jq-pilot',
+    'how big is this json?',
     'use-tool',
     'use-practice',
     'OSI Viz',
@@ -214,6 +215,18 @@ test('jq-pilot links to its repository without a live site', async ({ page }) =>
   await expect(dialog.getByRole('link', { name: 'https://github.com/lpmi-13/jq-pilot' }))
     .toHaveAttribute('href', 'https://github.com/lpmi-13/jq-pilot');
   await expect(dialog.getByText('Live at')).toHaveCount(0);
+});
+
+test('how big is this json? links to its repository and live practice site', async ({ page }) => {
+  await page.goto('/');
+  await page.getByRole('button', { name: 'Open how big is this json? details' }).click();
+
+  const dialog = page.getByRole('dialog', { name: 'how big is this json?' });
+  await expect(dialog).toContainText('size of JSON payloads');
+  await expect(dialog.getByRole('link', { name: 'https://github.com/lpmi-13/howbigisthisjson' }))
+    .toHaveAttribute('href', 'https://github.com/lpmi-13/howbigisthisjson');
+  await expect(dialog.getByRole('link', { name: 'https://howbigisthisjson.netlify.app' }))
+    .toHaveAttribute('href', 'https://howbigisthisjson.netlify.app');
 });
 
 test('SLO Jams links to its live site without exposing its private repository', async ({ page }) => {

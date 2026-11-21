@@ -8,6 +8,7 @@ import doomPerfWebP from "./img/portfolio/doom-perf.webp";
 import forkscapeWebP from "./img/portfolio/forkscape.webp";
 import githubUserStatsWebP from "./img/portfolio/githubUserStats.webp";
 import graphitWebP from "./img/portfolio/graphit.webp";
+import howBigIsThisJsonWebP from "./img/portfolio/howbigisthisjson.webp";
 import howFastWebP from "./img/portfolio/howfast_circle.webp";
 import ipWebP from "./img/portfolio/ip.webp";
 import jqPilotWebP from "./img/portfolio/jq-pilot.webp";
@@ -166,6 +167,18 @@ export const techItemList: PortfolioItemData[] = [
     imageNameWebP: jqPilotWebP,
     projectName: "jq-pilot",
     repoURL: GITHUB_BASE_URL + "jq-pilot",
+  },
+  {
+    altText:
+      "Grey JSON code block of a customer's username and orders, cut off at the bottom",
+    date: "March 2023",
+    description:
+      "A browser-based micromaterial for practising estimating the size of JSON payloads. Each round generates a random JSON response, and learners guess how many bytes it would take without whitespace, as it would be sent over the network. Easy mode offers three choices and tracks a streak, while hard mode asks for a number and scores how close the guess was.",
+    focus: "React + JSON payload sizes",
+    imageNameWebP: howBigIsThisJsonWebP,
+    projectName: "how big is this json?",
+    repoURL: GITHUB_BASE_URL + "howbigisthisjson",
+    webURL: "https://howbigisthisjson.netlify.app",
   },
   {
     altText:
