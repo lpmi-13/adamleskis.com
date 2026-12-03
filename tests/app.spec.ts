@@ -171,7 +171,7 @@ test('orders each section from oldest to newest project', async ({ page }) => {
     'Thai phrase tones',
     'Rhyme Match',
   ]);
-  expect(await namesIn('math')).toEqual(['graphit', 'Add Blocks', 'Percent Wheel']);
+  expect(await namesIn('math')).toEqual(['graphit', 'Add Blocks', 'Percent Wheel', 'Angle Drag']);
   expect((await namesIn('miscellaneous')).slice(0, 6)).toEqual([
     'pypobot',
     'GitHub user stats',
@@ -227,6 +227,18 @@ test('how big is this json? links to its repository and live practice site', asy
     .toHaveAttribute('href', 'https://github.com/lpmi-13/howbigisthisjson');
   await expect(dialog.getByRole('link', { name: 'https://howbigisthisjson.netlify.app' }))
     .toHaveAttribute('href', 'https://howbigisthisjson.netlify.app');
+});
+
+test('Angle Drag links to its repository and live geometry playground', async ({ page }) => {
+  await page.goto('/');
+  await page.getByRole('button', { name: 'Open Angle Drag details' }).click();
+
+  const dialog = page.getByRole('dialog', { name: 'Angle Drag' });
+  await expect(dialog).toContainText('interior angles');
+  await expect(dialog.getByRole('link', { name: 'https://github.com/lpmi-13/angle-drag' }))
+    .toHaveAttribute('href', 'https://github.com/lpmi-13/angle-drag');
+  await expect(dialog.getByRole('link', { name: 'https://angle-drag.netlify.app' }))
+    .toHaveAttribute('href', 'https://angle-drag.netlify.app');
 });
 
 test('SLO Jams links to its live site without exposing its private repository', async ({ page }) => {

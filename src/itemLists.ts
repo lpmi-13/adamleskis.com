@@ -1,4 +1,5 @@
 import addBlocksWebP from "./img/portfolio/addblocks.webp";
+import angleDragWebP from "./img/portfolio/angle-drag.webp";
 import anreddWebP from "./img/portfolio/anredd.webp";
 import antweetWebP from "./img/portfolio/antweet.webp";
 import anwritingWebP from "./img/portfolio/anwriting.webp";
@@ -422,6 +423,18 @@ export const mathItemList: PortfolioItemData[] = [
     projectName: "Percent Wheel",
     repoURL: GITHUB_BASE_URL + "percentwheel",
     webURL: "https://percentwheel.netlify.app",
+  },
+  {
+    altText:
+      "Five-sided shape on a dotted board with corners A to E, corner A pressed and its angle marked, under a readout of 107.8°",
+    date: "December 2026",
+    description:
+      "A geometry playground for exploring interior angles. Learners drag the corners of a shape and watch each angle and its neighbours change while the total stays the same, then add, remove, double, or halve points to go from a triangle up to a hundred points. It can be used with a mouse, touch, or keyboard, and screen readers announce each angle.",
+    focus: "TypeScript + SVG + interior angles of polygons",
+    imageNameWebP: angleDragWebP,
+    projectName: "Angle Drag",
+    repoURL: GITHUB_BASE_URL + "angle-drag",
+    webURL: "https://angle-drag.netlify.app",
   },
 ];
 

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="650" viewBox="0 0 900 650">
+  <rect width="900" height="650" fill="#f19c2e"/>
+
+  <defs>
+    <!-- the app's dotted board, running past the edge of the circle -->
+    <pattern id="board" x="-9" y="2" width="34" height="34" patternUnits="userSpaceOnUse">
+      <rect width="34" height="34" fill="#fff"/>
+      <circle cx="17" cy="17" r="3.5" fill="#cfcfcf"/>
+    </pattern>
+  </defs>
+  <circle cx="450" cy="325" r="265" fill="url(#board)"/>
+
+  <!-- the dragged five-point shape (angles A 107.8, B 109.5, C 93.6, D 112.8, E 116.4 = 540) -->
+  <polygon points="432,230 596.6,318.8 566,515 350,495 305,352" fill="#fff"/>
+
+  <!-- angle mark in corner A -->
+  <path d="M432,230 L371.4,288.2 A84,84 0 0 0 505.9,269.9 Z" fill="#1fa5b7"/>
+  <path d="M371.4,288.2 A84,84 0 0 0 505.9,269.9" fill="none" stroke="#13110f" stroke-width="7" stroke-linecap="round"/>
+
+  <polygon points="432,230 596.6,318.8 566,515 350,495 305,352" fill="none" stroke="#13110f" stroke-width="14" stroke-linejoin="round"/>
+
+  <!-- corner handles B to E -->
+  <g fill="#fff" stroke="#13110f" stroke-width="8">
+    <circle cx="596.6" cy="318.8" r="23"/>
+    <circle cx="566" cy="515" r="23"/>
+    <circle cx="350" cy="495" r="23"/>
+    <circle cx="305" cy="352" r="23"/>
+  </g>
+  <g fill="#13110f" font-family="Lato, sans-serif" font-size="25" font-weight="700" text-anchor="middle">
+    <text x="596.6" y="327.8">B</text>
+    <text x="566" y="524">C</text>
+    <text x="350" y="504">D</text>
+    <text x="305" y="361">E</text>
+  </g>
+
+  <!-- pressed corner A: filled handle inside a ring -->
+  <circle cx="432" cy="230" r="33" fill="#fff" stroke="#13110f" stroke-width="8"/>
+  <circle cx="432" cy="230" r="24" fill="#13110f"/>
+  <text x="432" y="239" fill="#fff" font-family="Lato, sans-serif" font-size="25" font-weight="700" text-anchor="middle">A</text>
+
+  <!-- angle readout above the pressed corner -->
+  <rect x="321" y="114" width="222" height="64" rx="32" fill="#fff" stroke="#13110f" stroke-width="8"/>
+  <text x="432" y="161" text-anchor="middle" font-family="Lato, sans-serif" font-weight="700" fill="#13110f"><tspan font-size="34" fill="#1fa5b7">A</tspan><tspan dx="10" font-size="44">107.8°</tspan></text>
+</svg>
